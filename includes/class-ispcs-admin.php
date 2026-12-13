@@ -36,6 +36,9 @@ class ISPCS_Admin {
 
 	public function action_links( $links ) {
 		array_unshift( $links, '<a href="' . esc_url( $this->url() ) . '">' . esc_html__( 'Scan', 'intellectsight-php-compatibility-scanner' ) . '</a>' );
+		if ( ! defined( 'ISPCSPRO_VERSION' ) ) {
+			$links[] = '<a href="https://intellectsight.com/products/intellectsight-php-compatibility-scanner-pro" target="_blank" rel="noopener">' . esc_html__( 'Get Pro', 'intellectsight-php-compatibility-scanner' ) . '</a>';
+		}
 		return $links;
 	}
 
@@ -478,6 +481,16 @@ class ISPCS_Admin {
 
 		if ( is_array( $report ) ) {
 			$this->render_report( $report );
+		}
+		if ( ! defined( 'ISPCSPRO_VERSION' ) ) {
+			echo '<p class="description">' . wp_kses(
+				sprintf(
+					/* translators: %s: link to the Pro add-on. */
+					__( 'Want every PHP version checked at once, scheduled scans and alerts after updates? See %s.', 'intellectsight-php-compatibility-scanner' ),
+					'<a href="https://intellectsight.com/products/intellectsight-php-compatibility-scanner-pro" target="_blank" rel="noopener">PHP Compatibility Scanner Pro</a>'
+				),
+				array( 'a' => array( 'href' => array(), 'target' => array(), 'rel' => array() ) )
+			) . '</p>';
 		}
 		echo '</div>';
 	}

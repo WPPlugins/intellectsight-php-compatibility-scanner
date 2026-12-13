@@ -4,7 +4,7 @@ Tags: php, php 8, compatibility, upgrade, deprecated
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,6 +43,10 @@ The scanner reads code without running it, so it cannot see everything. Code tha
 2. Activate it.
 3. Go to **Tools → PHP Compatibility**, choose the PHP version and click **Scan now**.
 
+== Pro add-on ==
+
+[PHP Compatibility Scanner Pro](https://intellectsight.com/products/intellectsight-php-compatibility-scanner-pro) is a separate paid add-on that checks every PHP version at once, shows which version your site is ready for, runs scheduled scans and scans after every update, and sends alerts for new problems. Nothing in the free plugin is locked or limited.
+
 == Frequently Asked Questions ==
 
 = Does it slow down my site? =
@@ -68,6 +72,9 @@ Yes. On multisite only network administrators can run the scan, because it reads
 3. Details show the file, the line and how to fix each problem.
 
 == Changelog ==
+
+= 1.0.1 =
+* Added a link to the optional PHP Compatibility Scanner Pro add-on. The free plugin is unchanged and stays fully functional.
 
 = 1.0.0 =
 * First release.
