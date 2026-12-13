@@ -1,0 +1,27 @@
+.ispcs-lead{max-width:60em;font-size:14px}
+.ispcs-box{background:#fff;border:1px solid #c3c4c7;border-radius:4px;padding:4px 18px 8px;max-width:1100px}
+.ispcs-cols{display:flex;flex-wrap:wrap;gap:24px}
+.ispcs-cols fieldset{flex:1 1 280px;min-width:0}
+.ispcs-cols legend{font-weight:600;margin-bottom:6px}
+.ispcs-item{display:block;margin:4px 0;overflow-wrap:anywhere}
+.ispcs-tag{display:inline-block;padding:0 7px;border-radius:9px;font-size:11px;background:#edfaef;color:#005c12}
+.ispcs-quick .button-link{text-decoration:underline}
+.ispcs-bar{background:#f0f0f1;height:10px;border-radius:5px;max-width:520px;overflow:hidden}
+.ispcs-bar i{display:block;height:10px;width:0;background:#2271b1;transition:width .2s}
+.ispcs-error .ispcs-status{color:#d63638;font-weight:600}
+.ispcs-cards{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0}
+.ispcs-card{background:#fff;border:1px solid #c3c4c7;border-radius:4px;padding:14px 18px;min-width:180px}
+.ispcs-card b{display:block;font-size:26px;line-height:1.2}
+.ispcs-card span{color:#646970}
+.ispcs-good{border-left:4px solid #00a32a}.ispcs-warn{border-left:4px solid #dba617}.ispcs-bad{border-left:4px solid #d63638}
+.ispcs-badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;white-space:nowrap}
+.ispcs-badge.bad{background:#fcf0f1;color:#8a2424}.ispcs-badge.warn{background:#fcf9e8;color:#614a00}.ispcs-badge.good{background:#edfaef;color:#005c12}
+.ispcs-muted{color:#646970;font-size:12px}
+.ispcs-table details{margin-top:6px}
+.ispcs-detail{width:100%;border-collapse:collapse;margin-top:6px}
+.ispcs-detail td{padding:4px 8px;border-top:1px solid #f0f0f1;vertical-align:top}
+.ispcs-file{font-family:Menlo,Consolas,monospace;font-size:12px;word-break:break-all;width:38%}
+.ispcs-detail tr.ispcs-error td:first-child{border-left:3px solid #d63638}
+.ispcs-detail tr.ispcs-warning td:first-child{border-left:3px solid #dba617}
+.ispcs-detail tr.ispcs-info td:first-child{border-left:3px solid #72aee6}
+@media (max-width:782px){.ispcs-file{width:auto}.ispcs-table th:nth-child(5),.ispcs-table td:nth-child(5){display:none}}
